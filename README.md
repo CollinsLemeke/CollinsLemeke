@@ -55,6 +55,8 @@ My infrastructure background shapes how I build. I think about how a model runs,
 
 ### 🚀 LemX.ai
 
+<a href="https://lemx.ai"><img src="assets/lemx-logo.png" alt="LemX.ai logo" width="220"></a>
+
 **Small, private, energy-aware AI.** LemX.ai is an AI research and development company based in Greater Manchester, built on one framework: **Green AI as a Service**.
 
 - **Research:** studying how small, energy-aware models can match much larger ones on focused tasks
